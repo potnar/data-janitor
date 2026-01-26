@@ -43,7 +43,7 @@ export function Footer() {
               </li>
               <li>
                 <a
-                  href="https://www.linkedin.com/in/twoj-profil" // PAMIĘTAJ O PODMIANIE!
+                  href="https://www.linkedin.com/in/mikołaj-cholewa-4b909573/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="hover:text-blue-600 flex items-center gap-2 transition-colors"
@@ -67,7 +67,7 @@ export function Footer() {
               kolumny bez wysyłania danych na serwer.
             </p>
 
-            {/* NOWE: Sekcja dla korpo-szukających */}
+            {/* Sekcja dla korpo-szukających */}
             <div className="pt-2 border-t border-slate-200">
               <p className="text-[10px] text-slate-400 font-semibold uppercase tracking-wider mb-1">
                 Also works as:
